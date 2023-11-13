@@ -3,10 +3,6 @@ Je suis développeur web freelance.
 
 Je développe un site web pour une école de Kung-Fu, l'école Dragon-Tigre située à La Rochelle. Il existe un site vieillissant pour l'école en WordPress et JQuery qui ne reflète pas les bonnes pratiques actuelles dans la conception des sites Web et qui offrent une expérience utilisateur de mauvaise qualité. J'aimerais proposer un site web qui résolve cela et qui offre plus de services aux élèves et au gestionnaire du site.
 
-## Contraintes
-- pas ou peu de communication avec les responsables
-- pas de matériels de bonnes qualités
-
 
 ## Objectifs
 
@@ -34,3 +30,28 @@ Je développe un site web pour une école de Kung-Fu, l'école Dragon-Tigre situ
 - Ajouter des services numériques pour les administrateurs de l'association
 - Offrir une belle expérience de l'histoire du kung-fu
 - Ajouter une boutique : PDF, abonnements, cartes postales, vêtements
+
+## Public
+- Particuliers à partir de 7 ans habitant aux environs de La Rochelle
+- Professionnels voulant se perfectionner
+
+## Livrables
+- Maquette & Charte graphique :
+  - Design system Figma
+  - Illustrations de qualité SVG
+  - Photos de bonne qualité
+- Site Web
+- Communication graphique des documents de l'association
+
+
+## Critères de réussite
+- Score Lighthouse
+- Viralité sur les réseaux sociaux
+- Retours pratiquants
+- Nombre d'interactions
+- Augmentation des soutiens, achats ou abonnements
+
+
+## Contraintes
+- pas ou peu de communication avec les responsables
+- pas de matériels de bonnes qualités
