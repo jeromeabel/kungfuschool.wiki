@@ -40,7 +40,8 @@ Je développe un site web pour une école de Kung-Fu, l'école Dragon-Tigre situ
   - Design system Figma
   - Illustrations de qualité SVG
   - Photos de bonne qualité
-- Site Web
+- Site Web Responsive
+- Interface d'administration
 - Communication graphique des documents de l'association
 
 
