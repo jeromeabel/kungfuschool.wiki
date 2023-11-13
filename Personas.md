@@ -1,4 +1,11 @@
 ## Véritables témoignages
+
+Tirés des vidéos suivantes :
+- https://vimeo.com/263127628
+- https://vimeo.com/267488074
+- https://vimeo.com/266087509
+
+
 - **Sylvie**:  Je pense qu'au cours de ces presque dix ans de pratique, ma personnalité a aussi été beaucoup été influencé par tout ce que j'ai pu faire dans cette salle. Je suis enseignante. Le Qi-Cong et la méditation peuvent parfois mettre utile dans mes relations avec les enfants et les parents parfois.
 - **Olivier** : Le Kung-Fu, avant d'être un art martial et un sport de combat, c'est clairement une philosophie de vie. Ça permet de régir toute sa vie.
 - **Julien** : J'ai sincèrement du mal à imaginer ce que représenterait ma vie sans le kung-fu.
