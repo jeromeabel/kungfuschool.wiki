@@ -1,4 +1,4 @@
-Documentation de l'école du développement du site d'une école de Kung-Fu.
+Documentation du développement du site pour l'école de Kung-Fu Dragon Tigre
 
 ## Analyse
 - [[Personas]]
