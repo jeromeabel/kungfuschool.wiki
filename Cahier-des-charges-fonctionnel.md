@@ -17,6 +17,7 @@ Je développe un site web pour une école de Kung-Fu, l'école Dragon-Tigre situ
 - Améliorer la visualisation des cours (structuration, niveaux), du planning et des tarifs
 - Offrir une meilleure expérience utilisateur, susciter l'envie de suivre l'actualité de l'école : animations, images de qualité
 - Permettre l'administration des articles
+- Référencement ne marche pas sur le site de la fédération : https://ou-pratiquer.ffaemc.fr/fr/trouver-club-faemc/la-rochelle.html
 
 **2/ Secondaires**
 - Ajouter un formulaire de contact
