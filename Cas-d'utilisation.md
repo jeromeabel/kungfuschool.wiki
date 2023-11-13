@@ -1,6 +1,6 @@
 ## Acteurs
 - 𖨆 Visiteur
-- 𖨆 Élève
+- 𖨆 Élève (pratiquant)
 - 𖨆 Admin
 
 ## Cas d'utilisations
