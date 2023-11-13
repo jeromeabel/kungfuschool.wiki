@@ -12,7 +12,7 @@
 Élise est une passionnée d'arts martiaux qui souhaite explorer différentes écoles de Kung Fu en France. Elle recherche des informations générales sur les écoles, les cours offerts, les niveaux d'études, les tarifs, et souhaite connaître l'emplacement de chaque école.
 
 
-## Sophie, l'admin efficace
+## Sophie, l'admin efficace
 Sophie est l'administratrice de l'école de Kung Fu. Elle est responsable de la gestion globale de l'école, de la communication avec les élèves et de la mise à jour du contenu sur le site.
 
 ## Antoine, l'élève déterminé
