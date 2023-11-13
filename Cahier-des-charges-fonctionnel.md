@@ -1,7 +1,7 @@
 ## Contexte
 Je suis développeur web freelance. 
 
-Je développe un site web pour une école de Kung-Fu, l'école Dragon-Tigre située à La Rochelle. Il existe un site vieillissant pour l'école en WordPress et JQuery qui ne reflète pas les bonnes pratiques actuelles dans la conception des sites Web et qui pourraient offrir plus de services aux élèves et au gestionnaire du site.
+Je développe un site web pour une école de Kung-Fu, l'école Dragon-Tigre située à La Rochelle. Il existe un site vieillissant pour l'école en WordPress et JQuery qui ne reflète pas les bonnes pratiques actuelles dans la conception des sites Web et qui offrent une expérience utilisateur de mauvaise qualité. J'aimerais proposer un site web qui résolve cela et qui offre plus de services aux élèves et au gestionnaire du site.
 
 ## Contraintes
 - pas ou peu de communication avec les responsables
