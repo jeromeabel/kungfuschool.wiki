@@ -156,6 +156,7 @@ A2 --> A4
 Objectifs :
 - Fidéliser les élèves avec des contenus exclusifs (Augmenter le temps de présence des élèves)
 - Améliorer l'expérience d'apprentissage : suivi, contenu
+- Mettre en place un système pour recueillir et afficher les témoignages.
 
 ```mermaid
 graph LR
@@ -171,18 +172,19 @@ subgraph "Web App"
 	  U2("Consulter Niveaux Etudes")
 	  U3("Gérer sa Progression")
 	  U4("Consulter Ressources Pédagogiques Exclusives")
+          U5("Gérer Temoignages")
 	end
 
 	subgraph "Espace Admin"
-	  U5("Consulter Statistiques Apprentissage")
-	  U6("Gérer Ressources Pédagogiques")
-	  U7("Gérer Progression Enseignement")
-    U8("Délivrer Diplômes")
+	  U6("Consulter Statistiques Apprentissage")
+	  U7("Gérer Ressources Pédagogiques")
+	  U8("Gérer Progression Enseignement")
+          U9("Délivrer Diplômes")
 	end
 end
 
-A2 --> U1 & U2 & U3 & U4
-A3 --> U5 & U6 & U7 & U8
+A2 --> U1 & U2 & U3 & U4 & U5
+A3 --> U6 & U7 & U8 & U9
 
 ```
 
